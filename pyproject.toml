@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canadian-corporate-salary-dividend-optimizer"
+version = "0.1.0"
+description = "Zero-dependency Canadian CCPC Salary vs. Non-Eligible Dividend compensation & integration optimizer with LM Studio."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+canadian-corporate-salary-dividend-optimizer = "corp_comp_opt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
